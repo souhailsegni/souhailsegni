@@ -1,70 +1,39 @@
+Hi there 👋
+Welcome to my profile! 🎉
 
-# Hi there 👋  
-**Welcome to my profile!** 🎉  
+🔭 Who am I?
+🌟 Souhail is a DevOps, Cloud, and Data Engineer focused on building scalable cloud-native systems, reliable data pipelines, automated infrastructure, and AI-powered applications & workflows.
+I'm a continuous learner and technology enthusiast who loves to:
+- ⚙️ Develop and maintain reliable systems
+- 🧩 Solve problems
+- 🧠 Deep-dive into AI, agents, and emerging architectures
+- 📚 Constantly self-learn and experiment with new tools
+- 🤝 Share with others
+- ✍️ Write articles
+- ❤️ Help others
 
----
+🌱 Expertises
+- ☁️ Cloud Systems:
+  - Architecting, deploying, and managing cloud and hybrid infrastructures on AWS (EKS, EC2, S3, Amplify)
+- ☸️ Kubernetes & Containers:
+  - 3+ years of experience with Docker, Kubernetes (Helm, Argo CD, Minikube), and KVM for containerized workloads and GitOps deployments
+- ⚙️ Infrastructure as Code & Automation:
+  - 3+ years of experience with Terraform, Ansible, GitLab CI, GitHub Actions, and Git
+- 🗄️ Data Engineering & Observability:
+  - 2+ year of experience building ETL pipelines, backend APIs, and distributed data systems with Python, SQL, PostgreSQL, DynamoDB, Redis, RabbitMQ, Elasticsearch, Filebeat, Kibana, Prometheus, and Grafana[cite: 2]
+- 🤖 AI, Agentic Systems & Self-Learning:
+  - Actively expanding into Agentic AI, LangChain, LangGraph, and workflow orchestration to design intelligent, tool-driven applications[cite: 2]
+  - Strong hands-on self-learning habit—rapidly mastering new frameworks, prototyping AI workflows, and turning continuous study into practical engineering solutions[cite: 2]
+- 🐍 Programming & Web:
+  - 4+ years of Python development, alongside Bash, JavaScript, HTML, and CSS
 
-### 🔭 **Who am I?**  
+📫 How to reach me
+- 💼 [LinkedIn](https://www.linkedin.com/in/souhail-segni-651471217/)
+- 🦊 [GitLab](https://gitlab.com/souhailsegni)
+- 📝 [Medium](https://medium.com/@souhailsegni)
+- 📧 [contact.souhail.segni@gmail.com](mailto:contact.souhail.segni@gmail.com)
+- 📝 [Dev.to](https://dev.to/souhailsegni)
 
-🌟 Souhail is a **highly motivated and committed DevOps and Cloud Engineer**, with specialized skills in **Cloud Native technologies**.  
-I'm a technology enthusiast who loves to:  
-
-- ⚙️ **Develop and maintain reliable systems**  
-- 🧩 **Solve problems**  
-- 🤝 **Share with others**  
-- ✍️ **Write articles**  
-- ❤️ **Help others**  
-
----
-
-### 🌱 **Expertises**  
-
-- ☁️ **Cloud Systems**:  
-  Proficient in **architecting, deploying, and managing** Cloud systems on **AWS**.  
-
-- ☸️ **Kubernetes/Containers**:  
-  **2 years** of impactful production involvement in constructing and maintaining **Container and Kubernetes platforms**, harnessing the full power of highly scalable Cloud Native Apps.  
-
-- ⚙️ **Configuration Management and Infrastructure as Code**:  
-  A seasoned practitioner, proficient in leveraging **Terraform**, **Helm**, and **Ansible** to orchestrate Cloud Native infrastructural components.  
-
-- 🐍 **Programming**:  
-  Adept with **3 years** of Python development.  
-
-- 🔄 **DevOps Practices**:  
-  Including **CI/CD pipelines** (specifically using **GitHub Actions**) and **version control systems (VCS)** utilizing **Git**.  
-
----
-
-### 📫 **How to reach me**  
-
-- 💼 [**LinkedIn**](https://www.linkedin.com/in/souhail-segni-651471217)
-- 🛠️ [GitLab](https://gitlab.com/segni_souhail) 
-- 📝 [**Medium**](https://medium.com/@souhail.segni)  
-- 📧 [**Email**](mailto:contact.souhail.segni@gmail.com)
-- 📝 [**Dev.to**](https://dev.to/souhailsegni)   
-
----
-
-✨ **Thank you for visiting!**  
-
----
-
-💡 **Fun Fact**:  
-*Every day brings a new opportunity to innovate, learn, and grow!*  
-
-
-<!--
-**souhailsegni/souhailsegni** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+✨ Thank you for visiting!
+💡 Fun Fact:
+Every day brings a new opportunity to innovate, learn, and grow!
